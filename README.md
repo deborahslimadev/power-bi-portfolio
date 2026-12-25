@@ -20,9 +20,9 @@ An interactive Power BI dashboard exploring The Beatles' cultural impact through
 ### 2. Dune: Box Office & Characters
 **Film Data Analysis**
 
-*Coming soon.*
+An interactive Power BI dashboard analyzing box office performance and character appearances in Denis Villeneuve's Dune films.
 
-An analysis of the Dune film franchise, exploring box office performance and character appearances.
+[View Project Repository](https://github.com/deborahslimadev/dune-box-office-analysis)
 
 ---
 
