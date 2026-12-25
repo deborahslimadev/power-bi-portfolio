@@ -1,1 +1,49 @@
-# power-bi-portfolio
+# Power BI Portfolio
+
+Welcome to my Power BI portfolio!
+
+I'm a Data Analyst with 9 years of experience in technology, including hands-on experience with data analysis, reporting, data quality, and data visualization.
+
+This repository brings together my Power BI projects, showcasing practical applications of data analysis, business intelligence, and storytelling.
+
+## Projects
+
+### 1. Beatles by Numbers
+**Cultural Impact & Data Analysis**
+
+An interactive Power BI dashboard exploring The Beatles' cultural impact through music charts, certifications, awards, and historical data.
+
+[View Project](https://github.com/deborahslimadev/beatles-by-numbers)
+
+---
+
+### 2. Dune: Box Office & Characters
+**Film Data Analysis**
+
+*Coming soon.*
+
+An analysis of the Dune film franchise, exploring box office performance and character appearances.
+
+---
+
+### 3. Ticket Analytics Dashboard
+**Operational Data Analysis**
+
+*Coming soon.*
+
+An interactive dashboard focused on ticket volume, status distribution, and backlog monitoring.
+
+---
+
+## Tools & Technologies
+
+- Power BI
+- DAX
+- SQL
+- Microsoft Excel
+- Data Visualization
+- Data Storytelling
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/deborahslima)
