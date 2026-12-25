@@ -6,14 +6,14 @@ I'm a Data Analyst with 9 years of experience in technology, including hands-on 
 
 This repository brings together my Power BI projects, showcasing practical applications of data analysis, business intelligence, and storytelling.
 
-## Projects
+## Featured Projects
 
 ### 1. Beatles by Numbers
 **Cultural Impact & Data Analysis**
 
 An interactive Power BI dashboard exploring The Beatles' cultural impact through music charts, certifications, awards, and historical data.
 
-[View Project](https://github.com/deborahslimadev/beatles-by-numbers)
+[View Project Repository](https://github.com/deborahslimadev/beatles-by-numbers)
 
 ---
 
