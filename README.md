@@ -27,6 +27,7 @@ An interactive Power BI dashboard analyzing box office performance and character
 ---
 
 ### 3. Ticket Analytics | Power BI
+**Operational Performance & Ticket Analysis**
 Operational analysis of ticket volume, backlog, resolution status, and recurring issues. Includes offender rankings and concentration analysis.
 
 [View Repository](https://github.com/deborahslimadev/ticket-analytics-dashboard)
